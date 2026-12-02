@@ -23,11 +23,11 @@ st.session_state.experimentele_modus = st.toggle(
 
 experimenteel = st.session_state.experimentele_modus
 
-if experimenteel:
-    st.warning(
-        "Experimentele modus actief: sommige instellingen vallen buiten "
-        "de specificaties van de PTM 535 en zijn niet gevalideerd."
-    )
+# if experimenteel:
+#     st.warning(
+#         "Experimentele modus actief: sommige instellingen vallen buiten "
+#         "de specificaties van de PTM 535 en zijn niet gevalideerd."
+#     )
 
 
 # constanten
